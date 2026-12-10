@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Echo translate",
+    "description": "Click the Translate button at the bottom-right corner to open the panel. Pasting a sentence translates it at once and shows the romanization Google returns, and typing translates after a pause; the speaker buttons read the source or the translation aloud with Google Translate's voice at normal or slow speed. Translation and speech use translate.googleapis.com, so entered text is sent to Google and the panel needs network access to Google; one request allows 5000 characters for translation and 2400 for speech."
+  }
+}
